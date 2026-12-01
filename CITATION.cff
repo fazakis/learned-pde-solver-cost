@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these experiments or data, please cite this paper."
+title: "Accuracy and Computational Efficiency of Neural and Numerical Solvers for Repeated PDE Solves"
+type: software
+authors:
+  - family-names: Fazakis
+    given-names: Nikos
+  - family-names: Giannoutakis
+    given-names: Konstantinos M.
+  - family-names: Kotsiantis
+    given-names: Sotiris B.
+  - family-names: Gravvanis
+    given-names: George A.
+repository-code: "https://github.com/fazakis/learned-pde-solver-cost"

@@ -1,0 +1,97 @@
+stream,operator,comparator,target,comparable,no_slower,first,interpretation
+P4,deeponet,fd,0.01,,,,not comparable
+P4,deeponet,fd,0.05,,,,not comparable
+P4,deeponet,fd,0.1,,,,not comparable
+P4,deeponet,fem,0.01,,,,not comparable
+P4,deeponet,fem,0.05,,,,not comparable
+P4,deeponet,fem,0.1,,,,not comparable
+P4,deeponet,spectral,0.01,,,,not comparable
+P4,deeponet,spectral,0.05,,,,not comparable
+P4,deeponet,spectral,0.1,,,,not comparable
+P4,deeponet,feature,0.01,,,,not comparable
+P4,deeponet,feature,0.05,,,,not comparable
+P4,deeponet,feature,0.1,,,,not comparable
+P4,modal,fd,0.01,,,,not comparable
+P4,modal,fd,0.05,,,,not comparable
+P4,modal,fd,0.1,1,,,slower at all comparable prefixes
+P4,modal,fem,0.01,,,,not comparable
+P4,modal,fem,0.05,,,,not comparable
+P4,modal,fem,0.1,1,,,slower at all comparable prefixes
+P4,modal,spectral,0.01,,,,not comparable
+P4,modal,spectral,0.05,,,,not comparable
+P4,modal,spectral,0.1,1,,,slower at all comparable prefixes
+P4,modal,feature,0.01,,,,not comparable
+P4,modal,feature,0.05,,,,not comparable
+P4,modal,feature,0.1,1,,,slower at all comparable prefixes
+fixed,deeponet,fd,0.01,,,,not comparable
+fixed,deeponet,fd,0.05,,,,not comparable
+fixed,deeponet,fd,0.1,,,,not comparable
+fixed,deeponet,fem,0.01,,,,not comparable
+fixed,deeponet,fem,0.05,,,,not comparable
+fixed,deeponet,fem,0.1,,,,not comparable
+fixed,deeponet,spectral,0.01,,,,not comparable
+fixed,deeponet,spectral,0.05,,,,not comparable
+fixed,deeponet,spectral,0.1,,,,not comparable
+fixed,deeponet,feature,0.01,,,,not comparable
+fixed,deeponet,feature,0.05,,,,not comparable
+fixed,deeponet,feature,0.1,,,,not comparable
+fixed,modal,fd,0.01,,,,not comparable
+fixed,modal,fd,0.05,,,,not comparable
+fixed,modal,fd,0.1,,,,not comparable
+fixed,modal,fem,0.01,,,,not comparable
+fixed,modal,fem,0.05,,,,not comparable
+fixed,modal,fem,0.1,,,,not comparable
+fixed,modal,spectral,0.01,,,,not comparable
+fixed,modal,spectral,0.05,,,,not comparable
+fixed,modal,spectral,0.1,,,,not comparable
+fixed,modal,feature,0.01,,,,not comparable
+fixed,modal,feature,0.05,,,,not comparable
+fixed,modal,feature,0.1,,,,not comparable
+bank,deeponet,fd,0.01,,,,not comparable
+bank,deeponet,fd,0.05,,,,not comparable
+bank,deeponet,fd,0.1,,,,not comparable
+bank,deeponet,fem,0.01,,,,not comparable
+bank,deeponet,fem,0.05,,,,not comparable
+bank,deeponet,fem,0.1,,,,not comparable
+bank,deeponet,spectral,0.01,,,,not comparable
+bank,deeponet,spectral,0.05,,,,not comparable
+bank,deeponet,spectral,0.1,,,,not comparable
+bank,deeponet,feature,0.01,,,,not comparable
+bank,deeponet,feature,0.05,,,,not comparable
+bank,deeponet,feature,0.1,,,,not comparable
+bank,modal,fd,0.01,,,,not comparable
+bank,modal,fd,0.05,,,,not comparable
+bank,modal,fd,0.1,,,,not comparable
+bank,modal,fem,0.01,,,,not comparable
+bank,modal,fem,0.05,,,,not comparable
+bank,modal,fem,0.1,,,,not comparable
+bank,modal,spectral,0.01,,,,not comparable
+bank,modal,spectral,0.05,,,,not comparable
+bank,modal,spectral,0.1,,,,not comparable
+bank,modal,feature,0.01,,,,not comparable
+bank,modal,feature,0.05,,,,not comparable
+bank,modal,feature,0.1,,,,not comparable
+new,deeponet,fd,0.01,,,,not comparable
+new,deeponet,fd,0.05,,,,not comparable
+new,deeponet,fd,0.1,1,,,slower at all comparable prefixes
+new,deeponet,fem,0.01,,,,not comparable
+new,deeponet,fem,0.05,,,,not comparable
+new,deeponet,fem,0.1,1,,,slower at all comparable prefixes
+new,deeponet,spectral,0.01,,,,not comparable
+new,deeponet,spectral,0.05,,,,not comparable
+new,deeponet,spectral,0.1,1,,,slower at all comparable prefixes
+new,deeponet,feature,0.01,,,,not comparable
+new,deeponet,feature,0.05,,,,not comparable
+new,deeponet,feature,0.1,1,,,slower at all comparable prefixes
+new,modal,fd,0.01,,,,not comparable
+new,modal,fd,0.05,,,,not comparable
+new,modal,fd,0.1,,,,not comparable
+new,modal,fem,0.01,,,,not comparable
+new,modal,fem,0.05,,,,not comparable
+new,modal,fem,0.1,,,,not comparable
+new,modal,spectral,0.01,,,,not comparable
+new,modal,spectral,0.05,,,,not comparable
+new,modal,spectral,0.1,,,,not comparable
+new,modal,feature,0.01,,,,not comparable
+new,modal,feature,0.05,,,,not comparable
+new,modal,feature,0.1,,,,not comparable

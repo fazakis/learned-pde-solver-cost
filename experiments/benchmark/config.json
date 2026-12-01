@@ -1,0 +1,62 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "torch": "2.11.0+cu130"
+  },
+  "seconds": {
+    "low": 2,
+    "medium": 6,
+    "high": 18
+  },
+  "lr": {
+    "pinn": 0.001,
+    "gpinn": 0.003,
+    "adaptive": 0.001,
+    "deeponet": 0.001
+  },
+  "grids": {
+    "poisson1": {
+      "fem": {
+        "low": 4096,
+        "medium": 4096,
+        "high": 4096
+      },
+      "fd": {
+        "low": 4096,
+        "medium": 4096,
+        "high": 4096
+      }
+    },
+    "poisson2": {
+      "fem": {
+        "low": 256,
+        "medium": 256,
+        "high": 256
+      },
+      "fd": {
+        "low": 256,
+        "medium": 256,
+        "high": 256
+      }
+    },
+    "heat": {
+      "fem": {
+        "low": 512,
+        "medium": 512,
+        "high": 512
+      },
+      "fd": {
+        "low": 512,
+        "medium": 512,
+        "high": 512
+      }
+    }
+  },
+  "step_caps": {
+    "low": 256,
+    "medium": 1024,
+    "high": 4096
+  }
+}
